@@ -41,8 +41,11 @@ header .container {
 }
 
 .logo {
-    font-weight: 900;
-    font-size: 1.5rem;
+    font-family:'Times New Roman', Times, serif; 
+    font-size: 40px;
+    right: 100px;
+    position: relative;
+    color: #E6C77A;
 }
 
 .logo span { color: var(--orange); }
@@ -52,7 +55,7 @@ nav ul li { margin-left: 20px; }
 nav ul li a { color: white; text-decoration: none; font-weight: bold; font-size: 0.9rem; }
 
 .btn-contato {
-    background: var(--orange);
+    background: #E6C77A;
     padding: 8px 15px;
     border-radius: 4px;
 }
@@ -60,7 +63,7 @@ nav ul li a { color: white; text-decoration: none; font-weight: bold; font-size:
 /* Hero */
 .hero {
     background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
-                url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80');
+                url(img/hero.jpeg) no-repeat;
     background-size: cover;
     background-position: center;
     height: 80vh;
@@ -74,8 +77,8 @@ nav ul li a { color: white; text-decoration: none; font-weight: bold; font-size:
 .hero p { font-size: 1.2rem; margin-bottom: 30px; }
 
 .btn-main {
-    background: var(--orange);
-    color: white;
+    background: #E6C77A;
+    color: rgb(0, 0, 0);
     padding: 15px 30px;
     text-decoration: none;
     font-weight: bold;
@@ -85,13 +88,13 @@ nav ul li a { color: white; text-decoration: none; font-weight: bold; font-size:
     transition: 0.3s;
 }
 
-.btn-main:hover { background: #e65c00; }
+.btn-main:hover { background:  rgba(255, 255, 255, 0.8); }
 
 /* Portfolio */
 .portfolio { padding: 80px 0; background: var(--gray); text-align: center; }
 .portfolio h2 { margin-bottom: 50px; position: relative; }
 .portfolio h2::after {
-    content: ''; background: var(--orange); width: 50px; height: 3px;
+    content: ''; background:  rgba(255, 255, 255, 0.8);; width: 50px; height: 3px;
     position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%);
 }
 
@@ -120,7 +123,7 @@ nav ul li a { color: white; text-decoration: none; font-weight: bold; font-size:
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    background-color: rgba(255, 102, 0, 0.8); /* Laranja com transparência */
+    background-color: rgba(255, 255, 255, 0.8); /* Branco com transparência */
     color: white;
     border: none;
     padding: 15px;
